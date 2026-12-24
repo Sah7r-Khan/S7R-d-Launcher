@@ -9,7 +9,7 @@ dependencies:
 settings:
   ktor: enabled
   jvm:
-    mainClass: com.example.s7r_d_launcher.server.ApplicationKt
+    mainClass: com.s7rd.launcher.server.ApplicationKt
 
 test-dependencies:
   - $ktor.server.testHost

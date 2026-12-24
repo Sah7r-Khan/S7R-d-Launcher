@@ -9,5 +9,5 @@ dependencies:
 settings:
   compose: enabled
   android:
-    namespace: com.example.s7r_d_launcher
-    applicationId: com.example.s7r_d_launcher
+    namespace: com.s7rd.launcher
+    applicationId: com.s7rd.launcher
