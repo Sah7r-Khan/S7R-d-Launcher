@@ -1,4 +1,4 @@
-package com.example.s7r_d_launcher.server
+package com.s7rd.launcher.server
 
 import io.ktor.client.request.get
 import io.ktor.client.statement.bodyAsText

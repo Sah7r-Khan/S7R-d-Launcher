@@ -1,4 +1,4 @@
-package com.example.s7r_d_launcher
+package com.s7rd.launcher
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
